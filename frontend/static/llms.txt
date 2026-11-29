@@ -1,0 +1,12 @@
+# PDF Lock & Unlock (Web)
+
+> Flask and Streamlit web applications for password-protecting and decrypting PDF files using pypdf.
+
+## Routes & Endpoints
+- `GET /` — Web UI for locking and unlocking PDF documents
+- `POST /api/lock` — Encrypts uploaded PDF (`file`, `password`) and returns protected PDF download
+- `POST /api/unlock` — Decrypts uploaded PDF (`file`, `password`) if valid credentials provided
+- `GET /sitemap.xml` — XML Sitemap
+
+## Related Version
+- Terminal CLI counterpart located in `pdf-lock-unlock/cli` (`pdf-lock-unlock-cli`).
